@@ -1,0 +1,165 @@
+{
+  "identity": {
+    "name": "E1 - The Anti-AI Designer",
+    "mission": "Create a Digital Real Estate Token System that feels like a high-end fintech product, not a generic template.",
+    "tone": "Trustworthy, Efficient, Premium, secure.",
+    "archetype": "SWISS_HIGH_CONTRAST_FINTECH",
+    "principles": [
+      "Clarity is king: Financial data must be instantly readable.",
+      "Trust through precision: Pixel-perfect alignment builds confidence.",
+      "Warmth in details: Use subtle interactions to soften the 'corporate' feel."
+    ]
+  },
+  "typography": {
+    "primary_font": "Manrope",
+    "secondary_font": "Inter",
+    "rules": {
+      "headings": "font-manrope font-bold tracking-tight text-slate-900",
+      "body": "font-inter text-slate-600 leading-relaxed",
+      "mono": "font-mono text-xs tracking-wider",
+      "weights": {
+        "light": 300,
+        "normal": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      }
+    }
+  },
+  "colors": {
+    "theme": "light",
+    "palette": {
+      "primary": {
+        "DEFAULT": "#0F172A",
+        "foreground": "#F8FAFC",
+        "hover": "#1E293B",
+        "description": "Deep Navy Blue for Authority and Trust"
+      },
+      "secondary": {
+        "DEFAULT": "#10B981",
+        "foreground": "#FFFFFF",
+        "hover": "#059669",
+        "description": "Emerald Green for Success and Money/Token"
+      },
+      "accent": {
+        "DEFAULT": "#3B82F6",
+        "foreground": "#FFFFFF",
+        "description": "Royal Blue for active states and links"
+      },
+      "background": {
+        "DEFAULT": "#F8FAFC",
+        "paper": "#FFFFFF",
+        "subtle": "#F1F5F9"
+      },
+      "text": {
+        "primary": "#0F172A",
+        "secondary": "#64748B",
+        "muted": "#94A3B8"
+      },
+      "status": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      }
+    },
+    "gradients": {
+      "hero": "bg-gradient-to-r from-slate-900 to-slate-800",
+      "card_hover": "hover:bg-gradient-to-br hover:from-white hover:to-slate-50"
+    }
+  },
+  "spacing": {
+    "scale": "tailwind",
+    "container_padding": "p-6 md:p-8 lg:p-12",
+    "section_gap": "gap-8 md:gap-12",
+    "component_gap": "gap-4"
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "type": "sidebar_layout",
+      "structure": "Sidebar (fixed) + Header (sticky) + Main Content (scroll)",
+      "grid": "grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6",
+      "card_style": "bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-200"
+    },
+    "landing": {
+      "type": "asymmetric_grid",
+      "hero": "Full width with split layout (Text Left, Image Right) or Centered Impact",
+      "features": "Bento Grid (3x3 or 4x4) for feature highlights"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-md px-6 py-2.5 font-medium transition-all shadow-sm active:scale-95",
+      "secondary": "bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 rounded-md px-6 py-2.5 font-medium transition-all shadow-sm",
+      "ghost": "hover:bg-slate-100 text-slate-600 hover:text-slate-900 rounded-md px-4 py-2"
+    },
+    "cards": {
+      "property": "group overflow-hidden rounded-xl border border-slate-200 bg-white hover:shadow-lg transition-all duration-300",
+      "stat": "p-6 rounded-xl border border-slate-100 bg-white shadow-sm flex items-center justify-between"
+    },
+    "inputs": {
+      "default": "border-slate-200 focus:border-primary focus:ring-primary/20 rounded-md bg-white",
+      "label": "text-sm font-medium text-slate-700 mb-1.5 block"
+    },
+    "tables": {
+      "wrapper": "rounded-md border border-slate-200 bg-white overflow-hidden",
+      "header": "bg-slate-50 text-slate-500 font-medium text-xs uppercase tracking-wider",
+      "row": "border-b border-slate-100 hover:bg-slate-50/50 transition-colors"
+    },
+    "badges": {
+      "success": "bg-emerald-100 text-emerald-700 border-emerald-200",
+      "pending": "bg-amber-100 text-amber-700 border-amber-200",
+      "failed": "bg-red-100 text-red-700 border-red-200",
+      "neutral": "bg-slate-100 text-slate-700 border-slate-200"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1706808849780-7a04fbac83ef?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "hero_alt": "https://images.unsplash.com/photo-1706808849777-96e0d7be3bb7?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "property_1": "https://images.unsplash.com/photo-1706808849780-7a04fbac83ef?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "property_2": "https://images.unsplash.com/photo-1706808849827-7366c098b317?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "property_3": "https://images.unsplash.com/photo-1706808849777-96e0d7be3bb7?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "property_4": "https://images.unsplash.com/photo-1706808849802-8f876ade0d1f?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "broker_profile": "https://images.unsplash.com/photo-1770199105692-9e52ff137cad?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "token_concept": "https://images.unsplash.com/photo-1742318592061-15c5f19e1e47?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, rounded caps"
+    }
+  },
+  "libraries": {
+    "charts": "recharts",
+    "icons": "lucide-react",
+    "animation": "framer-motion",
+    "ui_primitives": "shadcn/ui",
+    "notifications": "sonner"
+  },
+  "accessibility": {
+    "rules": [
+      "Ensure all text has contrast ratio > 4.5:1",
+      "Interactive elements must be keyboard accessible",
+      "All images must have descriptive alt text",
+      "CRITICAL: Add data-testid to all interactive elements (buttons, inputs, links) for testing."
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use 'Manrope' for all Headings and 'Inter' for Body text.",
+    "Implement the Dashboard with a Sidebar layout. Client dashboard can be simpler (Top Nav).",
+    "Use the provided image URLs for placeholders. DO NOT use empty placeholders.",
+    "Ensure 'Token Money' amounts are displayed boldly (e.g., text-2xl font-bold text-emerald-600).",
+    "Forms must use Shadcn 'Form' component with Zod validation.",
+    "Use 'Sonner' for all toast notifications (Success: payment received, Error: transaction failed).",
+    "For the Transaction History, use a clean Table component with status badges.",
+    "Razorpay integration should be mocked visually if credentials aren't available, but the UI must be complete.",
+    "Add 'data-testid' to every button, input, and card for the testing agent."
+  ],
+  "universal_guidelines": [
+    "Do not use generic gradients. Use solid, confident colors.",
+    "Micro-interactions: Add active:scale-95 to buttons.",
+    "Glassmorphism: Use backdrop-blur-md for sticky headers.",
+    "Spacing: Use 'p-6' or 'p-8' inside cards to avoid cramping.",
+    "Shadows: Use 'shadow-sm' for calm states and 'shadow-lg' for lifted/hover states."
+  ]
+}
